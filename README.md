@@ -2,6 +2,8 @@
 
 Este repositório contém o desenvolvimento de uma análise exploratória e diagnóstica de dados para um aquário moderno. O projeto integra dados de qualidade da água, visitação diária, ocorrências veterinárias e parâmetros operacionais de segurança de múltiplos tanques biológicos.
 
+> 📌 **Fonte dos Dados**: As informações de contexto de negócio, as regras operacionais de segurança e os dados utilizados neste projeto foram obtidos a partir do portal interno do aquário: [Intranet do Case](https://chiavinik.github.io/case-aquario-dados/intranet.html).
+
 O principal objetivo é cruzar variáveis ambientais e operacionais para entender os gatilhos de estresse na fauna marinha e otimizar a experiência de visitação sem comprometer o ecossistema biológico.
 
 ---
